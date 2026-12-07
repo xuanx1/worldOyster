@@ -55,6 +55,7 @@
     "Milan": "Milano",
     "Bari": "Bari",
     "Verona": "Verona",
+    "Bologna": "Bologna",
     "Turin": "Torino",
     "Genoa": "Genova / Zena",
     "Como": "Como",

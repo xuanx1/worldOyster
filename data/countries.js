@@ -221,7 +221,7 @@ window.CITY_TO_COUNTRY = {
     'Lisbon': 'Portugal', 'Porto': 'Portugal',
 
     // Europe - Italy
-    'Rome': 'Italy', 'Florence': 'Italy', 'Venice': 'Italy', 'Milan': 'Italy', 'Verona': 'Italy',
+    'Rome': 'Italy', 'Bologna': 'Italy', 'Florence': 'Italy', 'Venice': 'Italy', 'Milan': 'Italy', 'Verona': 'Italy',
     'Turin': 'Italy', 'Brescia': 'Italy', 'Naples': 'Italy', 'Pompeii': 'Italy', 'Bari': 'Italy',
     'Salerno': 'Italy', 'Amalfi': 'Italy', 'Catania': 'Italy', 'Palermo': 'Italy', 'Modena': 'Italy',
     'Rimini': 'Italy', 'Caserta': 'Italy', 'Genoa': 'Italy', 'La Spezia': 'Italy', 'Como': 'Italy', 'Monza': 'Italy',
@@ -320,7 +320,7 @@ window.CITY_TO_COUNTRY = {
     'Jeddah': 'Saudi Arabia', 'Mecca': 'Saudi Arabia', 'Madinah': 'Saudi Arabia',
     'Riyadh': 'Saudi Arabia', 'Dammam': 'Saudi Arabia', 'Al Khobar': 'Saudi Arabia',
     'Muscat': 'Oman', 'Salalah': 'Oman',
-    'Abu Dhabi': 'UAE', 'Sharjah': 'UAE',
+    'Dubai': 'UAE', 'Abu Dhabi': 'UAE', 'Sharjah': 'UAE',
     'Kuwait': 'Kuwait',
     'Giza': 'Egypt',
 

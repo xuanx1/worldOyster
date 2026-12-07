@@ -1,4 +1,11 @@
 origin,destination,mode,cost_sgd,date
+Munich,Bologna,train,73.99,20/12/2016
+Bologna,Florence,train,30.05,20/12/2016
+Florence,Milan,train,60.25,22/12/2016
+Milan,Zurich,train,58.89,23/12/2016
+Zurich,Paris,train,104.19,24/12/2016
+Paris,Brussels,train,73.99,27/12/2016
+Brussels,Amsterdam,train,58.89,29/12/2016
 Reykjavik,Akureyri,car,150,13/7/2017
 Akureyri,Reykjavik,car,150,15/7/2017
 Bangkok,Kanchanaburi,bus,20.5,16/6/2018

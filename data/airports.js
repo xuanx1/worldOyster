@@ -38,6 +38,7 @@ window.AIRPORT_COORDINATES = {
     'BUD': [47.4381, 19.2558],  // Budapest
     'OTP': [44.5711, 26.0850],  // Bucharest
     'FRA': [50.0379, 8.5622],   // Frankfurt
+    'MUC': [48.3538, 11.7861],  // Munich
     'LHR': [51.4700, -0.4543],  // London Heathrow
     'LGW': [51.1537, -0.1821],  // London Gatwick
     'BGY': [45.6739, 9.7042],   // Bergamo
@@ -453,6 +454,7 @@ window.AIRPORT_TO_CITY = {
     'TPE': 'Taipei',
     'HKG': 'Hong Kong',
     'DXB': 'Dubai',
+    'MUC': 'Munich',
     'KEF': 'Reykjavik',
 
     // Airports not previously mapped — use string-parsed city name

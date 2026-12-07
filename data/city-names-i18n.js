@@ -58,6 +58,7 @@
         "Be'er Sheva":   { ar:"بئر السبع", zh:"贝尔谢巴", fr:"Beer-Sheva", ru:"Беэр-Шева", es:"Beerseba" },
         "Bishkek":       { ar:"بيشكك", zh:"比什凯克", fr:"Bichkek", ru:"Бишкек" },
         "Bizerte":       { ar:"بنزرت", zh:"比塞大", ru:"Бизерта" },
+        "Bologna":       { ar:"بولونيا", zh:"博洛尼亚", ru:"Болонья", es:"Bolonia", fr:"Bologne" },
         "Bogota":        { ar:"بوغوتا", zh:"波哥大", fr:"Bogota", ru:"Богота", es:"Bogotá" },
         "Bozen":         { ar:"بولزانو", zh:"博尔扎诺", fr:"Bolzano", ru:"Больцано", es:"Bolzano" },
         "Brasov":        { ar:"براشوف", zh:"布拉索夫", ru:"Брашов" },
