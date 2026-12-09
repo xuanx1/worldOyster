@@ -289,9 +289,9 @@
     const of = toCity.originalFlight;
     if (of) {
       if (of.type === 'land') return true;
-      if (of.mode && /train|bus|ferry|car|drive|walk|road|rail/i.test(of.mode)) return true;
+      if (of.mode && /train|bus|ferry|boat|car|drive|walk|road|rail/i.test(of.mode)) return true;
     }
-    if (toCity.mode && /train|bus|ferry|car|drive|walk|road|rail/i.test(toCity.mode)) return true;
+    if (toCity.mode && /train|bus|ferry|boat|car|drive|walk|road|rail/i.test(toCity.mode)) return true;
     if (toCity.journeyType === 'land') return true;
     return false;
   }

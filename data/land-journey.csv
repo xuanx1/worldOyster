@@ -491,6 +491,8 @@ Lao Cai,Sapa,car,6.88,5/11/2026
 Sapa,Lao Cai,car,6.88,6/11/2026
 Lao Cai,Hekou,walk,0,6/11/2026
 Hekou,Kunming,train,17.68,6/11/2026
+Singapore,Batam,ferry,38,13/12/2023
+Batam,Singapore,ferry,38,15/12/2023
 Haikou,Sanya,train,15.5,18/12/2026
 Sanya,Haikou,train,13.5,18/12/2026
 Kaliningrad,Chernyshevskoe,bus,23.19,24/12/2026
@@ -498,7 +500,8 @@ Chernyshevskoe,Kybartai,walk,0,24/12/2026
 Kybartai,Vilnus,bus,32,24/12/2026
 Vilnus,Minsk,bus,118.1,25/12/2026
 Minsk,Vilnus,bus,118.1,27/12/2026
-Vilnus,Siauliai,train,14.2,28/12/2026
+Vilnus,Kaunas,train,3.2,28/12/2026
+Kaunas,Siauliai,train,14.2,28/12/2026
 Siauliai,Riga,bus,12.2,28/12/2026
 Riga,Tallinn,bus,23.68,29/12/2026
 Tallinn,St. Petersburg,bus,133.5,30/12/2026
@@ -516,3 +519,16 @@ Osaka,Kyoto,train,4.5,9/1/2027
 Kyoto,Kobe,train,9,9/1/2027
 Kobe,Osaka,train,3.5,9/1/2027
 Osaka,Tokyo,train,116.00,10/1/2027
+Seoul,Busan,train,54,5/2/2027
+Busan,Osaka,ferry,197,7/2/2027
+Chiang Rai,Sop Ruak,bus,3.2,17/2/2027
+Sop Ruak,Don Sao,boat,5.72,17/2/2027
+Don Sao,Sop Ruak,boat,5.72,17/2/2027
+Sop Ruak,Chiang Rai,bus,3.8,17/2/2027
+Chiang Rai,Chiang Mai,bus,6.2,18/2/2027
+Chiang Mai,Ban Rak Thai,bus,9.2,18/2/2027
+Ban Rak Thai,Chiang Mai,bus,9.2,20/2/2027
+Chiang Mai,Ayutthaya,train,28.2,20/2/2027
+Ayutthaya,Bangkok,train,3.7,20/2/2027
+Bangkok,Pattaya,bus,9.7,21/2/2027
+Pattaya,Bangkok,bus,9.7,21/2/2027

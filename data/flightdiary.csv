@@ -275,3 +275,7 @@ Date,Flight number,From,To,Dep time,Arr time,Duration,Airline,Aircraft,Registrat
 2027-01-03,MU565,"Shanghai / Pudong (PVG/ZSPD)","Singapore / Changi (SIN/WSSS)",14:30:00,20:10:00,05:40:00,"China Eastern Airlines (MU/CES)","Airbus A330-200 (A332)",,,0,0,0,,3653,2672,178,30,326.04
 2027-01-05,TR884,"Singapore / Changi (SIN/WSSS)","Tokyo / Narita (NRT/RJAA)",23:05:00,07:05:00,07:00:00,"Scoot (TR/TGW)","Boeing 787-9 (B789)",,,0,0,0,,2672,2105,2695,2088,269.64
 2027-01-11,TR885,"Tokyo / Narita (NRT/RJAA)","Singapore / Changi (SIN/WSSS)",08:20:00,14:35:00,07:15:00,"Scoot (TR/TGW)","Boeing 787-9 (B789)",,,0,0,0,,2105,2672,2695,2088,269.64
+2027-02-03,TR842,"Singapore / Changi (SIN/WSSS)","Seoul / Incheon (ICN/RKSI)",03:00:00,10:15:00,06:15:00,"Scoot (TR/TGW)","Boeing 787-8 (B788)",,,0,0,0,,2672,3602,2695,2087,212
+2027-02-12,TR881,"Osaka / Kansai (KIX/RJBB)","Singapore / Changi (SIN/WSSS)",11:30:00,17:30:00,07:00:00,"Scoot (TR/TGW)","Boeing 787-8 (B788)",,,0,0,0,,0,2672,2695,2087,445
+2027-02-15,TR670,"Singapore / Changi (SIN/WSSS)","Chiang Rai / Mae Fah Luang (CEI/VTCT)",16:40:00,18:50:00,03:10:00,"Scoot (TR/TGW)","Embraer E195-E2 (E295)",,,0,0,0,,2672,0,2695,0,145.22
+2027-02-23,TR637,"Bangkok / Suvarnabhumi (BKK/VTBS)","Singapore / Changi (SIN/WSSS)",17:00:00,20:40:00,02:40:00,"Scoot (TR/TGW)","Airbus A320-200 (A320)",,,0,0,0,,331,2672,2695,2059,113.19

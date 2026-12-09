@@ -78,6 +78,7 @@ PROFILE = {
     'train': 'rail',
     'metro': 'rail',
     'ferry': 'river',
+    'boat': 'river',
     'walk': 'trekking' if LOCAL else 'hiking-beta',
 }
 
@@ -622,7 +623,7 @@ def main():
             continue
 
         # Ferries come from OSM's own sailing ways, not from a router.
-        if mode == 'ferry':
+        if mode in ('ferry', 'boat'):
             ferry, ferr = fetch_ferry(cities[origin], cities[dest])
             if ferry:
                 pts, km = ferry

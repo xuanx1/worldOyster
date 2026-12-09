@@ -120,7 +120,7 @@ window.AIRPORT_TO_COUNTRY = {
     'CMB': 'Sri Lanka',
 
     // Asia - Thailand
-    'BKK': 'Thailand', 'DMK': 'Thailand', 'CNX': 'Thailand',
+    'BKK': 'Thailand', 'DMK': 'Thailand', 'CNX': 'Thailand', 'CEI': 'Thailand',
 
     // Asia - Vietnam
     'SGN': 'Vietnam', 'DAD': 'Vietnam', 'HAN': 'Vietnam',
@@ -280,9 +280,9 @@ window.CITY_TO_COUNTRY = {
     'Singapore': 'Singapore', 'Johor Bahru': 'Malaysia', 'Malacca': 'Malaysia', 'Batam': 'Indonesia',
     'Penang': 'Malaysia', 'Pengerang': 'Malaysia', 'Kota Kinabalu': 'Malaysia', 'Kuching': 'Malaysia', 'Miri': 'Malaysia', 'Bandar Seri Begawan': 'Brunei',
     'Moscow': 'Russia', 'St. Petersburg': 'Russia', 'Volgograd': 'Russia', 'Kaliningrad': 'Russia', 'Chernyshevskoe': 'Russia',
-    'Tallinn': 'Estonia', 'Riga': 'Latvia', 'Siauliai': 'Lithuania', 'Kybartai': 'Lithuania', 'Vilnius': 'Lithuania', 'Vilnus': 'Lithuania', 'Minsk': 'Belarus',
+    'Tallinn': 'Estonia', 'Riga': 'Latvia', 'Siauliai': 'Lithuania', 'Kybartai': 'Lithuania', 'Vilnius': 'Lithuania', 'Kaunas': 'Lithuania', 'Vilnus': 'Lithuania', 'Minsk': 'Belarus',
     'Da Nang': 'Vietnam', 'Danang': 'Vietnam', 'Hoi An': 'Vietnam', 'Ho Chi Minh City (Saigon)': 'Vietnam', 'Saigon': 'Vietnam', 'Hochiminh': 'Vietnam', 'Ho Chi Minh City': 'Vietnam', 'Hue': 'Vietnam', 'Hanoi': 'Vietnam', 'Hai Phong': 'Vietnam', 'Lao Cai': 'Vietnam', 'Sapa': 'Vietnam',
-    'Vientiane': 'Laos', 'Luang Prabang': 'Laos',
+    'Vientiane': 'Laos', 'Luang Prabang': 'Laos', 'Don Sao': 'Laos',
     'Phnom Penh': 'Cambodia', 'Siem Reap': 'Cambodia',
     // Myanmar
     'Yangon': 'Myanmar', 'Mandalay': 'Myanmar', 'Bago': 'Myanmar',
@@ -299,7 +299,7 @@ window.CITY_TO_COUNTRY = {
     'Ulaanbaatar': 'Mongolia',
     'Turkmenabat': 'Turkmenistan', 'Merv': 'Turkmenistan', 'Mary': 'Turkmenistan',
     'Ashgabat': 'Turkmenistan', 'Darvaza': 'Turkmenistan', 'Dashoguz': 'Turkmenistan',
-    'Chiang Mai': 'Thailand','Bangkok': 'Thailand', 'Pattaya': 'Thailand', 'Kanchanaburi': 'Thailand', 'Phuket': 'Thailand', 'Hatyai': 'Thailand', 'Songkhla': 'Thailand',
+    'Chiang Mai': 'Thailand', 'Chiang Rai': 'Thailand', 'Sop Ruak': 'Thailand', 'Ban Rak Thai': 'Thailand', 'Bangkok': 'Thailand', 'Pattaya': 'Thailand', 'Kanchanaburi': 'Thailand', 'Phuket': 'Thailand', 'Hatyai': 'Thailand', 'Songkhla': 'Thailand',
     'Yogyakarta': 'Indonesia', 'Surakarta': 'Indonesia', 'Jakarta': 'Indonesia', 'Bandung': 'Indonesia', 'Denpasar': 'Indonesia',
 
     // North America

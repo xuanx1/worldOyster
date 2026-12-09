@@ -136,6 +136,7 @@ window.AIRPORT_COORDINATES = {
     'CGK': [-6.1256, 106.6560], // Jakarta Soekarno-Hatta
     'CNX': [18.7668, 98.9628],  // Chiang Mai
     'BKK': [13.6900, 100.7501], // Bangkok Suvarnabhumi
+    'CEI': [19.9523, 99.8829],  // Chiang Rai Mae Fah Luang
     'SGN': [10.8188, 106.6519], // Ho Chi Minh City (Saigon)
     'DAD': [16.0439, 108.1987], // Da Nang
     'HAN': [21.2187, 105.8048], // Hanoi Noi Bai
@@ -260,6 +261,7 @@ window.AIRPORT_TO_CITY = {
     // Bangkok area airports -> Bangkok
     'BKK': 'Bangkok',
     'DMK': 'Bangkok',
+    'CEI': 'Chiang Rai',
 
     // Vietnam
     'HAN': 'Hanoi',
